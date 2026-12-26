@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="currentColor">
+  <title>ForjaMestre · Brasa</title>
+  <style>@media (prefers-color-scheme: dark) { svg:root { color: #FBF5E9; } }</style>
+  <path fill="var(--fm-marca,#D7261E)" fill-rule="evenodd" d="M56 3C86 8 91 26 80 42C75 51 94 47 96 33C117 64 99 100 59 100C11 100 6 54 46 30Q40 39 42 46C61 31 69 17 56 3Z
+    M43 68a4.5 4.5 0 0 1 9 0v11a4.5 4.5 0 0 1-9 0Z M64 68a4.5 4.5 0 0 1 9 0v11a4.5 4.5 0 0 1-9 0Z"/>
+  <path d="M39 102L52 105L46 113Q44 116 40 116H32Q28 116 30 111Q32 105 39 102ZM69 105L82 101Q91 106 85 111L75 116Q68 119 67 112Z"/>
+</svg>
